@@ -1,11 +1,1 @@
-class Solution:
-    def maxProfit(self, prices: list[int]) -> int:
-        profit = 0
-        min_price = prices[0]
-        for price in prices:
-            if price < min_price:
-                min_price = price
-            elif price - min_price > profit:
-                profit = price - min_price
-
-        return profit
+        max_profit = 0    def maxProfit(self, prices: list[int]) -> int:class Solution:        min_price = prices[0]        for price in prices:            min_price = min(price , min_price)            max_profit = max(max_profit , price - min_price)    #Time complexity: O(n)    #spacer complexity: O(1)        return max_profit
